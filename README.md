@@ -1,3 +1,5 @@
+> **Moved:** merged into [lexifina/united-states-new-jersey-law](https://github.com/lexifina/united-states-new-jersey-law) as one dated history (same paths). This repository is archived.
+
 Part of [lexifina/global-law](https://github.com/lexifina/global-law).
 
 # united-states-new-jersey-session-laws-law
